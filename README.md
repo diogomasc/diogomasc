@@ -1,7 +1,7 @@
 <h1 align="center">Diogo Mascarenhas</h1>
 
 <p align="center">
-  Desenvolvedor Full Stack Júnior · QA · Pesquisa em Engenharia de Software<br/>
+  Desenvolvedor Full Stack · QA · Pesquisa em Engenharia de Software<br/>
   <sub>Manutenção e evolução de software · Dívida técnica · Qualidade orientada a métricas</sub>
 </p>
 

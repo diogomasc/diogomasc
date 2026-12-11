@@ -8,7 +8,8 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/diogomasc">LinkedIn</a> ·
   <a href="mailto:diogomascarenhas0574@gmail.com">E-mail</a> ·
-  <a href="http://lattes.cnpq.br/2102198906146333">Lattes</a>
+  <a href="http://lattes.cnpq.br/2102198906146333">Lattes</a> ·
+  <a href="https://diogomasc.github.io/">Portfólio </a>
 </p>
 
 ---
